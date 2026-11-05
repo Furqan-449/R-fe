@@ -4,4 +4,11 @@ services:
     build: .
     container_name: client
     ports:
-      - "5173:5173"
+      - "80:80"
+    networks:
+      - dokploy-network
+    restart: unless-stopped
+
+networks:
+  dokploy-network:
+    external: true
