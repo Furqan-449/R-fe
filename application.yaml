@@ -7,7 +7,7 @@ spec:
   project: default
   source:
     repoURL: https://github.com/Furqan-449/R-fe.git
-    targetRevision: HEAD     # branch to follow
+    targetRevision: main     # branch to follow
     path: k8s                # only the files in this folder get deployed
   destination:
     server: https://kubernetes.default.svc   # this same cluster (minikube)
